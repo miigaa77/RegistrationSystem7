@@ -1,0 +1,5 @@
+CS101/Programming/3.0
+MATH101/Mathematics/3.0
+ENG101/English/2.0
+CS204/DataStructure/3.0
+CEC101/Chemistry/3.0

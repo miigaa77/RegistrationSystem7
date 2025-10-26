@@ -1,0 +1,5 @@
+SW/Software
+ENG/English
+IT/Imformation technology engineer
+EE/Electronic engineer
+CE/Chemistry engineer

@@ -1,0 +1,54 @@
+@startuml
+class Subject {
+~ String code
+~ float credit
++ String toString()
+}
+
+
+class Major {
+~ String code
++ String toString()
+}
+
+
+class Lesson {
+~ Subject subject
+~ int score
++ String toString()
+}
+
+
+class Student {
+~ String code
+~ LinkedList<Lesson> lessons
+~ float GPA
+~ void calculateGPA()
++ String toString()
+}
+
+
+class Registration {
+~ ArrayList<Student> studentList
+~ ArrayList<Subject> subjectList
+~ ArrayList<Major> majorList
+~ void loadSubjects()
+~ void loadMajors()
+~ void loadExams()
+~ void calculateAllGPA()
+~ Student findStudent(String)
+~ Subject findSubject(String)
+~ void listAllSubjects()
+~ void listAllMajors()
+~ void listAllStudents()
+~ void listFStudents()
+~ void listStudentsBySubject(String)
+~ void listStudentsByMajor(String)
+}
+
+
+class RegistrationSystem {
++ {static} void main(String[])
+}
+
+@enduml
