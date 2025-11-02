@@ -10,7 +10,6 @@ class RegistrationTest {
     void setup() {
         reg = new Registration();
 
-        // Хичээлүүдийг нэмэх
         reg.subjectList.add(new Subject("CS101", "Programming", 3));
         reg.subjectList.add(new Subject("MATH101", "Mathematics", 4));
 
@@ -70,6 +69,6 @@ class RegistrationTest {
             if (s.majorCode.equals("SW")) swStudents.add(s);
 
         assertEquals(1, swStudents.size());
-        assertEquals("SW001", swStudents.get(0).code);
+        assertEquals("SW001", swStudents.getFirst().code);
     }
 }
